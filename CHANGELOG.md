@@ -10,6 +10,13 @@ their dates are approximate (taken from file timestamps inside those archives).
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-21
+
+### Changed
+- Unified **Focus view** (フォーカス表示) naming across the extension, shortcuts (`toggle-focus-view`), all 8 locales, and Chrome Web Store listings.
+- Renamed the focus layout preset to **Single large window** (大きな1枚).
+- Package version bumped to `2.0.0` on the latest monochrome UI baseline (inline Register URLs + Window and bulk-import diagnostics).
+
 ## [1.11.2] - 2026-10-09
 
 Built from the 1.11.0 store package with `tools/patch-v1.11.2-inline-register.mjs`, which applies the 1.11.1 patch first.
@@ -107,7 +114,8 @@ The first release of the React panel. It replaces the earlier `deck.html` panel 
 - Tab groups for the windows the deck opens, multi-display support, a compact window list, and the display identification flash.
 - UI in English, Japanese, German, Spanish, French, Korean, Brazilian Portuguese and Simplified Chinese.
 
-[Unreleased]: https://github.com/takaoumehara/ai-window-deck/compare/v1.11.2...HEAD
+[Unreleased]: https://github.com/takaoumehara/ai-window-deck/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/takaoumehara/ai-window-deck/releases/tag/v2.0.0
 [1.11.2]: https://github.com/takaoumehara/ai-window-deck/releases/tag/v1.11.2
 [1.11.1]: https://github.com/takaoumehara/ai-window-deck/releases/tag/v1.11.1
 [1.7.0]: https://github.com/takaoumehara/ai-window-deck/releases/tag/v1.7.0
